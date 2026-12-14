@@ -1,0 +1,6 @@
+{
+  "name": "teal-reader",
+  "version": "0.3.0",
+  "description": "Dark theme with a teal accent, rounded message bubbles, a project-folder status line and a small celebration when a task finishes.",
+  "types": "./types/index.d.ts"
+}

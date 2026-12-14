@@ -1,0 +1,6 @@
+{
+  "name": "teal-reader",
+  "owner": { "name": "mfahmy55-cell" },
+  "description": "Teal Reader: a calm teal theme for Claude's desktop app, with a task-complete banner.",
+  "plugins": [{ "name": "teal-reader", "source": "./" }]
+}
